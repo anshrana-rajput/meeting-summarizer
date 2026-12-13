@@ -1,0 +1,7 @@
+[00:00] Priya Nair: Let's start. First item, the checkout redesign launch date.
+[00:15] Tom Becker: QA needs another week, so I'd say we ship on 14 January.
+[00:30] Priya Nair: Agreed, we decided to ship the checkout redesign on 14 January.
+[00:45] Tom Becker: I'll update the release checklist by Friday.
+[01:00] Lena Ortiz: I will send the rollout announcement to customers before 12 January.
+[01:20] Priya Nair: Great. Tom, can you also book the QA environment by Wednesday?
+[01:30] Tom Becker: Sure.
